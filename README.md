@@ -2,7 +2,7 @@
 
 <!--
 **anisa83/anisa83** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-##web developer student
+## web developer student
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
